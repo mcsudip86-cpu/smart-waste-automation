@@ -1,0 +1,20 @@
+2026-12-09 21:10:07 | Pipeline run started
+2026-12-09 21:10:07 | ALERT: BIN-14 (ORGANIC) at 88% -> Dispatch Zone-B Truck
+2026-12-09 21:10:07 | OK: BIN-14 (PLASTIC) at 42% full
+2026-12-09 21:10:07 | OK: BIN-14 (METAL) at 25% full
+2026-12-09 21:10:07 | OK: BIN-15 (PAPER) at 70% full
+2026-12-09 21:10:07 | ALERT: BIN-18 (METAL) at 90% -> Dispatch Zone-B Truck
+2026-12-09 21:10:07 | BIN-16 REJECTED: Invalid numeric sensor reading
+2026-12-09 21:10:07 | BIN-17 REJECTED: Ultrasonic distance out of range (0-100 cm)
+2026-12-09 21:10:07 | (blank) REJECTED: Missing bin_id
+2026-12-09 21:10:07 | Pipeline run finished
+2026-12-09 21:10:07 | Pipeline run started
+2026-12-09 21:10:07 | ALERT: BIN-14 (ORGANIC) at 88% -> Dispatch Zone-B Truck
+2026-12-09 21:10:07 | OK: BIN-14 (PLASTIC) at 42% full
+2026-12-09 21:10:07 | OK: BIN-14 (METAL) at 25% full
+2026-12-09 21:10:07 | OK: BIN-15 (PAPER) at 70% full
+2026-12-09 21:10:07 | ALERT: BIN-18 (METAL) at 90% -> Dispatch Zone-B Truck
+2026-12-09 21:10:07 | ALERT: BIN-16 (PLASTIC) at 86% -> Dispatch Zone-B Truck
+2026-12-09 21:10:07 | BIN-17 REJECTED: Ultrasonic distance out of range (0-100 cm)
+2026-12-09 21:10:07 | (blank) REJECTED: Missing bin_id
+2026-12-09 21:10:07 | Pipeline run finished

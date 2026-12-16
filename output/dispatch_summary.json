@@ -1,0 +1,12 @@
+{
+  "zone": "Zone-B",
+  "alert_threshold_pct": 85,
+  "accepted_readings": 6,
+  "rejected_readings": 2,
+  "truck_dispatch_count": 3,
+  "dispatch_alerts": [
+    "BIN-14 (ORGANIC) at 88% -> Dispatch Zone-B Truck",
+    "BIN-18 (METAL) at 90% -> Dispatch Zone-B Truck",
+    "BIN-16 (PLASTIC) at 86% -> Dispatch Zone-B Truck"
+  ]
+}
