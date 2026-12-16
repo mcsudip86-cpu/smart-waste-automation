@@ -3,10 +3,10 @@ from smart_waste_core import classify_waste, validate_reading
 
 
 @pytest.mark.parametrize("inductive, moisture, optical, expected", [
-    (1, 80, "organic", "METAL"),    # Wet metal can still routes to METAL
-    (0, 78, "organic", "ORGANIC"),  # High moisture routes to ORGANIC
-    (0, 18, "plastic", "PLASTIC"),  # Dry polymer routes to PLASTIC
-    (0, 14, "paper", "PAPER"),      # Dry cellulose routes to PAPER
+    (1, 80, "organic", "METAL"),    # wet metal can still goes to METAL
+    (0, 78, "organic", "ORGANIC"),  # wet food waste goes to ORGANIC
+    (0, 18, "plastic", "PLASTIC"),  # dry plastic bottle goes to PLASTIC
+    (0, 14, "paper", "PAPER"),      # dry paper goes to PAPER
 ])
 def test_classify_waste_priority(inductive, moisture, optical, expected):
     assert classify_waste(inductive, moisture, optical) == expected

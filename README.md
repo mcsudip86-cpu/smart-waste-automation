@@ -1,4 +1,4 @@
-﻿# Automated Smart Waste Management System
+# Automated Smart Waste Management System
 
 Student: Sudip M C (S24040637)
 Module: BCO403 / CYS403 System Automation
